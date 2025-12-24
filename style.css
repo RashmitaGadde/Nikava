@@ -493,7 +493,17 @@ header{
 
 /* ---------- Hero Section ---------- */
 .hero-section{
-    height: 240px;
+    height: 800px;
+    overflow: hidden;
+    position: relative;
+}
+.head-section .hero-img{
+    width: 100%;
+}
+.head-section .hero-image{
+    width: 100%;
+    height: auto;
+    object-fit: cover;
 }
 
 .hero-img h3{
@@ -576,17 +586,33 @@ header{
 .info-box{
     height: auto;
 }
+.info-box h3{
+    font-size: 20px;
+}
 
 .info-box button{
-    left: 28%;
+    left: 35%;
     bottom: 18px;
+    font-size: 10px;
+    padding: 15px;
+}
+.info-box button:hover{
+    color: #032848;
 }
 
 /* ---------- Team ---------- */
 .team-info{
     flex-direction: column;
 }
-
+.careers h1{
+    font-size: 20px;
+    top: 40%;
+}
+.careers button{
+padding: 10px;
+top: 50%;
+font-size: 10px;
+}
 /* ---------- Footer ---------- */
 .footer-container{
     grid-template-columns: 1fr;
@@ -611,4 +637,3 @@ header{
 }
 
 }
-
